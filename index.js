@@ -17,7 +17,7 @@ app.use('/api/auth', authRoutes);
 app.use('/api/users', userRoutes);
 
 mongoose.connect(process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/userdashboard', {
-    // useNewUrlParser and useUnifiedTopology are no longer necessary in Node.js MongoDB driver >= 4.0.0
+   
 })
 .then(() => console.log('MongoDB Connected'))
 .catch(err => console.log('MongoDB Connection Error: ', err));
